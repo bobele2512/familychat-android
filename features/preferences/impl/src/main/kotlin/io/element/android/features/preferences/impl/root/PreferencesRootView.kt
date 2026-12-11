@@ -306,7 +306,7 @@ private fun ColumnScope.Footer(
             .clickable(enabled = onClick != null, onClick = onClick ?: {})
             .padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 24.dp),
         textAlign = TextAlign.Center,
-        text = version,
+        text = "🐾 FamilyChat 0.5.0\nBasis: Element X $version\nHomeserver: matrix.schweglers.eu",
         style = ElementTheme.typography.fontBodySmRegular,
         color = ElementTheme.colors.textSecondary,
     )
