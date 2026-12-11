@@ -260,7 +260,7 @@ private fun OnBoardingLogo(
         contentAlignment = Alignment.Center,
     ) {
         Image(
-            painter = painterResource(id = onBoardingLogoResId),
+            painter = painterResource(id = R.drawable.familychat_mia),
             contentDescription = null
         )
     }
@@ -343,7 +343,7 @@ private fun OnBoardingButtons(
                             state.eventSink(OnBoardingEvent.OnVersionClick)
                         }
                         .padding(16.dp),
-                    text = stringResource(id = R.string.screen_onboarding_app_version, state.version),
+                    text = "FamilyChat 0.4.0 • Element X ${state.version}",
                     style = ElementTheme.typography.fontBodySmRegular,
                     color = ElementTheme.colors.textSecondary,
                 )
